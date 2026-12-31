@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      - name: Test
+        run: bun test
+      - name: Build package
+        run: bun run build
+      - name: Verify build output
+        run: |
+          test -f lib/index.js
+          test -f lib/types/index.d.ts

@@ -28,7 +28,8 @@
   ],
   "license": "MIT",
   "scripts": {
-    "test": "bun test"
+    "test": "bun test",
+    "build": "bun run scripts/build.ts"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": ">=0.3.0-rc.4",
