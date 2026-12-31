@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenLiri MCP",
+    "description": "将 OpenLiri MCP Server（办公、媒体、浏览器、Notebook、评测）接入 DeepSeek Harness。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

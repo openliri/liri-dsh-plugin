@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenLiri MCP",
+    "description": "Connect OpenLiri MCP servers (office, media, browser, notebook, evals) to DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

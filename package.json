@@ -1,0 +1,46 @@
+{
+  "name": "@openliri/dsh-plugin",
+  "version": "0.1.0",
+  "description": "Cordis adapter bundle that registers OpenLiri MCP servers with DeepSeek Harness",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "docs",
+    "cordis.patch.yml",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src",
+    "types"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-mcp-manager": ">=0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-mcp-manager": ">=0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

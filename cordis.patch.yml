@@ -1,0 +1,5 @@
+- insert:
+    - id: openliri-mcp
+      name: '@openliri/dsh-plugin'
+      config:
+        servers: []
